@@ -1531,8 +1531,15 @@ Contacto adicional：[LinkedIn](https://www.linkedin.com/in/ali-ivan-meres-varga
 
 La ruta elegida depende de las características del mineral y del diseño de la operación.
 
+## Ejemplo de circuito de concentrados Cu
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/conc_cu.png)
 
 </div>
+
 
 ## Ejemplo de circuito de concentrados Cu–Mo
 <!-- _class: fixedTitle -->
@@ -1691,6 +1698,14 @@ La cantidad tratada también cambió; revise las tres variables juntas.
 
 <!-- Compare los sentidos de cambio sin usar una sola variable como explicación completa: la ley de cabeza reportada baja, la recuperación sube y las toneladas procesadas aumentan. La compañía explica que el menor grado influyó en el descenso de cobre producido, parcialmente compensado por mayor tratamiento. En el ejercicio, las leyes publicadas están redondeadas; la estimación aritmética no sustituye el metal reportado. Use la hoja 04 para ubicar datos, reservando los cálculos de 2024 a los equipos. -->
 
+</div>
+
+## Principales retos Flotación
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/retos_cu.png)
 
 </div>
 
@@ -1723,11 +1738,19 @@ No se calcula recuperación de zinc si falta la ley de zinc en la alimentación 
 
 </div>
 
+## Ejemplo de circuito de concentrados polimetálico
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/conc_pm.png)
+
+</div>
+
 ## Ejemplo separado: operación polimetálica
 <!-- _class: fixedTitle -->
 
 <div class="div">
-
 
 Una operación de Huancavelica reportó para 2024:
 
@@ -1741,7 +1764,6 @@ Los indicadores kg Zn/t y oz Ag/t tienen unidades distintas.
 
 <!-- Esta referencia corresponde a otra operación, no a la concentradora de cobre de las diapositivas anteriores. Convierta toneladas de zinc a kilogramos antes de dividir por toneladas tratadas; la plata se mantiene en onzas por tonelada. Reserve los resultados numéricos para las filas 29 y 30 del taller. No presente esos cocientes como recuperación: para calcularla faltan las leyes o contenidos de alimentación y la definición de recuperación correspondiente. -->
 
-
 </div>
 
 ## Lixiviación en pilas
@@ -1754,6 +1776,23 @@ Los indicadores kg Zn/t y oz Ag/t tienen unidades distintas.
 
 ###### Esquema de la presentación de referencia facilitada por el docente; la solución rica continúa hacia su tratamiento.
 
+</div>
+
+## Ejemplo de lixiviación de cobre
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/lix_cu.png)
+
+</div>
+
+## Ejemplo de lixiviación de cobre
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/lix_au.png)
 
 </div>
 
@@ -1768,7 +1807,6 @@ Los indicadores kg Zn/t y oz Ag/t tienen unidades distintas.
 3. **Electrodeposición:** produce cátodos mediante energía eléctrica.
 
 Los costos pueden expresarse por t de mineral colocado o por lb de cátodo. Conviértalos a una base común antes de sumarlos.
-
 
 </div>
 
@@ -1791,14 +1829,12 @@ El periodo y el denominador difieren.
 
 <!-- Explique que una cifra se aplica a toneladas de mineral colocadas por día y la otra a libras de cobre producidas por año. Multiplicar cada par da montos para periodos diferentes; sumarlos sin convertir no tiene sentido. Para una conversión integral se necesitarían días de operación, metal recuperado y un límite claro que evite duplicar costos. El Excel plantea cálculos separados, no la reconstrucción del costo total de una operación real. -->
 
-
 </div>
 
 ## Consumos en LESDE
 <!-- _class: fixedTitle -->
 
 <div class="div">
-
 
 | Etapa | Recursos a vigilar |
 |---|---|
@@ -1815,7 +1851,6 @@ La recuperación, el tiempo y la mineralogía son relevantes para interpretar lo
 
 <div class="div">
 
-
 | Recurso | Relación a revisar |
 |---|---|
 | Ácido | kg por t tratada y recuperación |
@@ -1827,7 +1862,6 @@ El menor consumo debe evaluarse junto con recuperación y producción.
 
 <!-- Use el ácido como ejemplo de un insumo cuyo consumo depende de mineralogía y condiciones de proceso. Una reducción en kg por tonelada no equivale automáticamente a una mejora si también cae la recuperación o cambia el tiempo de lixiviación. En SX y EW destaque la necesidad de medir pérdidas, flujo de soluciones y energía del mismo periodo. La hoja 04 usa costos unitarios de un estudio; no proporciona consumos específicos ni facturas reales de estos insumos. -->
 
-
 </div>
 
 ## Comparabilidad entre operaciones
@@ -1835,11 +1869,9 @@ El menor consumo debe evaluarse junto con recuperación y producción.
 
 <div class="div">
 
-
 En el caso de esta sesión se usan **tres referencias separadas**: concentradora de cobre, operación polimetálica y estudio de LESDE.
 
 Cada referencia responde una pregunta distinta. No se deben presentar sus parámetros como si provinieran de la misma planta.
-
 
 </div>
 
@@ -1847,7 +1879,6 @@ Cada referencia responde una pregunta distinta. No se deben presentar sus parám
 <!-- _class: fixedTitle -->
 
 <div class="div">
-
 
 **Archivo:** cuaderno, caso 04 · **Excel:** «04 Flotación».
 
@@ -1947,37 +1978,352 @@ Al finalizar: 30 minutos de receso y 60 minutos de caso.
 
 </div>
 
-## Presupuesto como referencia de gestión
+## Estrategia: concepto
 <!-- _class: fixedTitle -->
 
 <div class="div">
 
+- Medio de establecer el propósito organizacional en términos de sus **objetivos de largo plazo, programas de acción y prioridades de asignación de recursos**.
+- Respuesta a las oportunidades y amenazas externas, y a las fortalezas y debilidades internas, para lograr una **ventaja competitiva razonable**. Busca la competitividad de la empresa.
 
-El presupuesto explicita volumen, consumo específico y precio para un período y una frontera definidos.
+**Objetivos estratégicos de una empresa minera:**
 
-Para explicar una diferencia, compare el costo real con una base coherente y documente cambios en mezcla de mineral, alcance y política de registro.
-
+- Rentabilidad · Nivel de reservas y recursos · Relaciones con comunidades y entorno
+- Costos eficientes · Explotación efectiva del yacimiento · Financiamiento del crecimiento
 
 </div>
 
-## Construcción de una línea de presupuesto
+ ## Estrategia: de la visión al presupuesto
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/estrategia.png)
+
+</div>
+
+## Definición de presupuesto
 <!-- _class: fixedTitle -->
 
 <div class="div">
 
+> El presupuesto es la **fase final del planeamiento estratégico**, que representa en términos financieros las implicancias de ejecutar los programas de acción de cada área de la organización.
 
-**Recurso:** energía, medios o reactivos de un centro.
+- Se ubica en el ciclo de gestión: **planear → organizar → ejecutar → controlar**.
+- Es uno de los **instrumentos de control** de la organización, junto con el MOF, el control interno, la auditoría externa, el dashboard de KPIs y los ratios de rentabilidad.
 
-**Volumen:** toneladas previstas para el periodo.
+</div>
 
-**Consumo específico:** cantidad del recurso por tonelada.
+## Objetivos del presupuesto
+<!-- _class: fixedTitle -->
 
-**Precio:** tarifa o costo por unidad del recurso.
+<div class="div">
 
-**Resultado:** volumen × consumo específico × precio.
+- Ser una **guía de acción** hacia los objetivos estratégicos.
+- **Comparar lo real con lo planificado** a nivel operativo.
+- **Optimizar** el empleo económico de los recursos.
+- Trabajar en forma **anticipada**, previniendo los hechos.
+- **Evaluar la actuación** de la compañía.
 
-<!-- Pida construir verbalmente una línea de energía desde el plan de tonelaje, una intensidad de referencia y la tarifa. Después cambie el recurso a bolas y compruebe que cambian las unidades. Un estándar presupuestario necesita responsable, versión, periodo y justificación técnica; una cifra histórica no es automáticamente el presupuesto. El caso 05 usa un año anterior como base de comparación, no como presupuesto aprobado, y combina tarifas externas para practicar la mecánica. -->
+</div>
 
+## Modelo presupuestal de una empresa minera
+<!-- _class: fixedTitle -->
+
+<div class="table-center">
+
+| Bloque | Contenido |
+|---|---|
+| I. Premisas | Precios de metales, tipo de cambio, inflación, <br> diésel, energía, salarios, regulaciones, *cut off* |
+| II. Plan de producción | Volúmenes físicos: mina y concentrados |
+| III. Opex | Por áreas y *cost drivers*: mina, planta, G&A, ventas, cierre |
+| IV. Ingresos | Por metal y subproducto, menos deducciones (maquila, penalidades, TC/RC) |
+| V. Capex | Mantenimiento, crecimiento y proyectos ambientales |
+| VI. Resumen financiero | EBITDA, EBIT, utilidad neta, flujo de caja operativo y libre |
+| VII. Indicadores | C1, AISC, punto de equilibrio y sensibilidad |
+
+</div>
+
+## Tipos de presupuesto
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![](./img/ppto1.png)
+
+</div>
+
+## Tipos de presupuesto: cómo se conectan
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+<br>
+
+![](./img/ppto2.png)
+
+</div>
+
+## Presupuesto operativo: producción y ventas
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+**Regla de construcción: primero unidades, luego soles o dólares.**
+
+- **Producción:** el plan parte de las unidades físicas. Ejemplo del curso: la mina procesa 20,000 TM/día y la planta concentradora produce 400 TM de concentrado/día.
+- El plan de producción trabaja con TM, leyes, recuperaciones y concentrados.
+- **Ventas:** los ingresos del período combinan pagos al **contado** y al **crédito**; se castigan los **incobrables** según su porcentaje histórico y se consideran las **devoluciones de impuestos**, si las hubiera.
+
+</div>
+
+## Presupuesto operativo: costo estándar
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+**Estándar:** cantidad cuidadosamente predeterminada del precio, costo o cantidad. Representa lo que se espera obtener en condiciones normales y suele expresarse por unidad.
+
+**Costo estándar = estándar de precio × estándar de eficiencia**
+
+- Camioneta: 4 US\$/gl × 0.05 gl/km = **0.20 US$/km**
+- **Costo de materiales directos = costo estándar × plan de producción** = 0.20 US\$/km × 96,500 km = **US$ 19,300**
+
+> Los estándares dan metas (planeación) y bases de comparación (control), y permiten excluir las ineficiencias del pasado.
+
+</div>
+
+## Presupuesto operativo: ejemplos en mina
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+- **Materiales directos (barras de 6'):** 0.045 US\$/pie perforado × 212 pp/m de avance × 1,500 m de avance = **US$ 14,310**.
+- **Empresas especializadas:** costo = TM de roca volada × PU de rotura. Ejemplo: 46 TM × 15 US\$/TM = **US$ 690**.
+- **Mano de obra:** se estima a partir del *headcount* requerido para los planes de producción y desarrollo. No se asume necesariamente la planilla actual, porque podría estar incompleta o sobredimensionada.
+- **Presupuesto de materiales:** variables, fijos y puntuales.
+
+</div>
+
+
+## Del costo de producción a la utilidad bruta
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+**Costo de producción por áreas (presupuesto de una compañía minera):** geología, minado, planta concentradora, talleres, energía, dirección de operaciones, equipos y mantenimiento, depreciación y amortización.
+
+| Concepto (S/, año 2012) | Total |
+|---|---|
+| Ventas de concentrados | 232,503,971 |
+| (−) Costo de producción | 86,329,388 |
+| **= Utilidad bruta** | **146,174,583** |
+
+</div>
+
+## Presupuesto financiero: de capital
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+- **Inversión:** gasto destinado a la adquisición de activos fijos o financieros para obtener rentabilidad futura; aplica recursos financieros para crear, renovar, ampliar o mejorar la capacidad operativa.
+- En minería, las **exploraciones** también son inversión en **intangibles**.
+- **Tributario (opción del minero):** exploración se deduce en el ejercicio en que se incurre o se amortiza según la vida estimada de la mina; desarrollo y preparación, en el ejercicio o hasta en 3 años.
+- Los recursos tienen un **costo de oportunidad**.
+
+</div>
+
+## Presupuesto de capital: costo de capital (CdC)
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+**CdC:** cantidad de inversión requerida para desarrollar una mina (no es el costo del dinero). Se expresa por oz de oro, TMF de cobre o TM de concentrado por año.
+
+- **Depende de:** tipo de mineral y de mina, infraestructura existente, topografía y clima.
+- **Ejemplo (proyecto de oro Maud Creek):** 50,000 oz Au/año con una inversión de US$ 20 MM → 20,000,000 / 50,000 = **400 US$/oz**.
+
+</div>
+
+## Presupuesto financiero: caja
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+**El presupuesto de Opex y Capex es la base principal** del presupuesto de caja. Otras fuentes de información:
+
+- **Efectivo y financiamiento:** saldos reales en caja y bancos, programas de pago de financiamientos recibidos, anuncios de aportes de capital.
+- **Políticas de la empresa:** dividendos, distribución y capitalización de utilidades, dietas; saldos y política de crédito (CxC); saldos y política de financiamiento con terceros (CxP).
+- **Impuestos y pagos especiales:** forma y monto del impuesto a la renta, fraccionamientos con Sunat, gasto social e impuestos especiales.
+
+</div>
+
+## Presupuesto de caja: cuándo se paga y se cobra
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+- **Mano de obra:** pagos según su oportunidad (por ejemplo, planillas en julio y diciembre).
+- **Materiales:** pagos según el financiamiento que otorga cada proveedor.
+- **Terceros:** los que proveen personal cobran conforme avanzan; los servicios públicos tienen fecha conocida; los de monto significativo suelen tener política de financiamiento; los pagos al Gobierno tienen fechas y montos conocidos.
+- **Ventas:** parte al contado y parte al crédito, castigando incobrables.
+
+</div>
+
+## Decisiones que se derivan del presupuesto y su control
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![](./img/ppto3.png)
+
+</div>
+
+## Roles en la elaboración del presupuesto
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+- **Responsables de área:** la formulación requiere la participación de todos. Áreas del ejemplo minero: geología, mina, planta, energía, talleres, equipo pesado y servicios generales.
+- **Gerentes:** usan las variaciones para implementar su estrategia; el presupuesto los motiva a ellos y a otros empleados.
+- **Gerencia de Finanzas (Costos y Presupuestos):** figura a cargo del presupuesto de la compañía minera del ejemplo.
+- **Personal administrador:** se necesita personal que administre el presupuesto.
+
+> "Planners do not plan, managers do" · "Involucrarse ≠ comprometerse" · "Lo que no se puede medir, no se puede controlar"
+
+</div>
+
+## Desafíos en su gestión y elaboración
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+- **Participación real:** involucrar y comprometer a todos los responsables de área, alineados con los objetivos estratégicos.
+- **Indicadores:** definirlos al formular el presupuesto para monitorear el desempeño de los procesos.
+- **Estimaciones:** la información se basa, en su parte más fundamental, en estimaciones.
+- **Presupuesto de caja:** integrar múltiples fuentes de información y programar los pagos según su oportunidad.
+- **Mano de obra:** presupuestar según el *headcount* requerido y no según la planilla actual.
+- **Forecast:** decidir por los valores más consistentes y medir su variabilidad con análisis estadístico.
+
+</div>
+
+## Forecast
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+> Es la estimación y el análisis de la **producción futura**, considerando los cambios en algunos o todos los parámetros fundamentales usados al calcular el presupuesto: TM, leyes, recuperaciones, precios de metales, costos, etc.
+
+**Resultado:** un nuevo presupuesto de producción y estado de resultados.
+
+**Pasos para el forecast de producción:**
+
+1. Analizar los niveles de TM por día. 2. Analizar la tendencia de las leyes mensuales. 3. Determinar la curva de correlación leyes vs. recuperación metalúrgica.
+4. Determinar los días de parada de planta. 5. Estudiar el *cash cost* por TM. 6. Decidir por los valores más consistentes y aplicar análisis estadístico para medir su variabilidad.
+
+</div>
+
+## Ventajas del presupuesto
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+- Promueve la **coordinación y comunicación** entre áreas; es una actividad altamente participativa.
+- Define una estructura de **procesos y responsabilidades**.
+- **Alinea procesos con costos** y evita vacíos de gastos o ingresos.
+- Es el marco para **juzgar el desempeño**; la herramienta de control por excelencia.
+- Da información de alto valor para **decisiones estratégicas**.
+- Se correlaciona con la información que entrega la **contabilidad**.
+- Mantiene los procesos **documentados, difundidos y medidos**.
+- Ayuda a cambiar la estrategia cuando las cosas no salen como se pronosticó.
+- Genera **aprendizaje** al compartir información e indicadores de gestión.
+
+</div>
+
+## Desventajas del presupuesto
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+- Aunque permite construir buena información, esta se basa en **estimaciones**.
+- Genera un **alto volumen de datos** que deben sistematizarse e incluirse en un sistema.
+- Necesita **personal** que lo administre y facilite la evolución de la organización.
+- En empresas controlistas, puede volverse **un fin en sí mismo** y perder su función instrumental.
+- Si se enfoca en funciones y no en procesos, puede generar **fricciones** por cuotas financieras y de poder.
+
+</div>
+
+## Análisis de variaciones: qué es y qué mide
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+![](./img/desv1.png)
+
+- **Control:** determinar cuánto se desvían los resultados de lo planeado para corregir. Si no hay acción, no tiene sentido el control.
+- **Favorable (F):** aumenta la utilidad operativa frente al presupuesto. 
+- **Desfavorable (D):** la disminuye.
+
+</div>
+
+## Variaciones: método 1 y método 2
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+**Método 1:** expresar el resultado como producto de factores y medir la variación de un factor con los demás constantes. *Caso A (dinamita):* 50,000 kg a 1.00 vs. 60,000 kg a 1.10.
+
+- Var. kg = 10,000 × 1.00 = US$ 10,000 · Var. precio = 60,000 × 0.10 = US$ 6,000 → **US$ 16,000**
+
+**Método 2:** separa también la variación combinada. *Caso:* 50,000 kg a 1.00 vs. 60,000 kg a 1.30.
+
+- Var. precio = 50,000 × 0.30 = 15,000 · Var. kg = 10,000 × 1.00 = 10,000
+- Var. combinada = 10,000 × 0.30 = 3,000 → **US$ 28,000**
+
+</div>
+
+## Variaciones: método 2 aplicado a ventas
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+Concentrado de cobre. **Ppto.:** 1,000 TMS, ley pagable 25 %, US$ 6,000/TM = US$ 1,500,000. **Real:** 1,050 TMS, 26 %, US$ 6,500/TM = US$ 1,774,500.
+
+| Desviación | US$ | % |
+|---|---|---|
+| Volumen | 75,000 | 27 % |
+| Ley | 60,000 | 22 % |
+| Cotización | 125,000 | 46 % |
+| Combinadas | 14,500 | 5 % |
+| **Total** | **274,500** | |
+
+> ¿El mayor ingreso obedece solo a la mejor cotización? No: la cotización explica 46 %.
+
+</div>
+
+## Presupuesto estático y presupuesto flexible
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+- **Estático:** proyección para **un solo nivel de actividad** planeado. Útil en planeamiento, inadecuado para medir el desempeño; apropiado para costos fijos, no para variables.
+- **Flexible:** calcula ingresos y costos con la **producción real**, con el mismo precio de venta, costos variables unitarios y costos fijos presupuestados. Se prepara al final del período.
+- **Ejemplo:** resultado real US$ 1,250 vs. presupuesto estático US$ 1,440 → variación de **US$ 190 D**, sin saber si viene del nivel de actividad o de costos.
+
+</div>
+
+## Variaciones: eficiencia y eficacia
+<!-- _class: fixedTitle -->
+
+<div class="div">
+
+<br>
+
+![](./img/var1.png)
+
+<br>
+
+**Ventas:** 1,000 u. a 1.75 (ppto.) vs. 1,100 u. a 1.80 (real) = **US$ 230** en total: **175** por volumen (eficacia) + **55** por precio (eficiencia).
 
 </div>
 
@@ -2378,7 +2724,6 @@ Contacto adicional：[LinkedIn](https://www.linkedin.com/in/ali-ivan-meres-varga
 
 ###### Al finalizar: 30 minutos de receso y 60 minutos de caso.
 
-
 </div>
 
 ## Mantenimiento como decisión económica
@@ -2392,24 +2737,24 @@ Para evaluar una intervención se comparan costos y consecuencias esperadas: dur
 
 </div>
 
-## Relación conceptual entre mantenimiento y pérdidas
+## Relación conceptual entre mntto y pérdidas
 <!-- _class: fixedTitle -->
 
-<div class="div">
+Esquema de la presentación de referencia facilitada por el docente; las curvas son conceptuales, no mediciones de una planta.
 
+<div class="image-center">
+<br> 
+<br> 
 
 ![#c h:400px](./img/Mntto1.png)
 
-###### Esquema de la presentación de referencia facilitada por el docente; las curvas son conceptuales, no mediciones de una planta.
-
-
 </div>
+
 
 ## Modelo de tiempos
 <!-- _class: fixedTitle -->
 
-<div class="div">
-
+<div class="table-center">
 
 | Tiempo | Pregunta |
 |---|---|
@@ -2419,7 +2764,6 @@ Para evaluar una intervención se comparan costos y consecuencias esperadas: dur
 | No disponible | ¿Cuánto tiempo quedó fuera según la definición? |
 
 Cada operación debe documentar cómo clasifica paradas programadas, fallas y restricciones externas.
-
 
 </div>
 
