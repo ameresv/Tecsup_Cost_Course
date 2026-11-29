@@ -3112,7 +3112,7 @@ Contacto adicional：[LinkedIn](https://www.linkedin.com/in/ali-ivan-meres-varga
 ## Sesión 07: ruta de teoría
 <!-- _class: fixedTitle -->
 
-<div class="div">
+<div class="table-center">
 
 
 | Tiempo | Desarrollo |
@@ -3122,6 +3122,33 @@ Contacto adicional：[LinkedIn](https://www.linkedin.com/in/ali-ivan-meres-varga
 | 55–90 min | NSR parcial y preparación del caso |
 
 ###### Al finalizar: 30 minutos de receso y 60 minutos de caso.
+
+</div>
+
+## Entendiendo el flujo comercial
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/flujo_comercial.png)
+
+</div>
+
+## Entendiendo el flujo comercial - Ingresos
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/flujo_comercial_1.png)
+
+</div>
+
+## Entendiendo el flujo comercial - Deducciones
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/flujo_comercial_2.png)
 
 </div>
 
@@ -3209,6 +3236,8 @@ Los contratos pueden usar deducciones mínimas, escalas u otras reglas. El porce
 
 </div>
 
+
+
 ## Recuperación, merma y pagabilidad
 <!-- _class: fixedTitle -->
 
@@ -3257,6 +3286,42 @@ La conversión de toneladas de Cu a libras se hace antes de aplicar el RC. Cada 
 ###### Fuentes: [Freeport, Cerro Verde, informe técnico 2024](https://www.sec.gov/Archives/edgar/data/831259/000083125925000006/a2024trscerroverde-finalxp.pdf).
 
 <!-- Señale que TC y RC son parámetros del estudio empleados como supuestos didácticos, no una cotización contractual vigente. Conecte la masa seca entregada con TC y el cobre pagable en libras con RC. Según el taller, la merma afecta tanto masa como metal y la refinación se cobra sobre libras pagables; los contratos pueden usar otras reglas. Pregunte qué ocurriría si se multiplicara el TC por toneladas de mineral en vez de concentrado. -->
+
+</div>
+
+## Entendiendo el flujo del NSR
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/nsr_full.png)
+
+</div>
+
+## Entendiendo el flujo del NSR
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/nsr_1.png)
+
+</div>
+
+## Entendiendo el flujo del NSR
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/nsr_2.png)
+
+</div>
+
+## Entendiendo el flujo del NSR
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/nsr_3.png)
 
 </div>
 
@@ -3577,6 +3642,33 @@ Para comparar valor comercial, considerar recuperaciones, pagabilidades y cargos
 
 </div>
 
+## Entendiendo el flujo del metal equivalente
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/metal_eq.png)
+
+</div>
+
+## Entendiendo el flujo del metal equivalente
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/metal_eq_1.png)
+
+</div>
+
+## Entendiendo el flujo del metal equivalente
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/metal_eq_2.png)
+
+</div>
+
 ## Cash cost por libra
 <!-- _class: fixedTitle -->
 
@@ -3655,6 +3747,15 @@ La columna de 2025 y los modelos de equilibrio quedan para los equipos.
 - La guía del **World Gold Council** sobre AISC se desarrolló para la industria del oro y exige revisar alcance y conceptos.
 
 ###### Fuente: [World Gold Council, All-In Costs](https://www.gold.org/about-gold/gold-supply/responsible-gold/all-in-costs).
+
+</div>
+
+## Entendiendo el flujo del AISC
+<!-- _class: fixedTitle -->
+
+<div class="image-center">
+
+![h:500](./img/aisc.png)
 
 </div>
 
@@ -3743,20 +3844,6 @@ Después evalúe escenarios combinados y restricciones operativas. Para decidir,
 - Comparen los precios y enumeren costos y supuestos omitidos.
 
 > ¿Qué conclusión se puede defender con estos datos y cuál requiere información adicional?
-
-</div>
-
-## Cierre del curso
-<!-- _class: fixedTitle -->
-
-<div class="div">
-
-Una recomendación de costos debe dejar claro:
-
-1. Qué decisión se evalúa y cuál es la frontera del análisis.
-2. Qué datos, unidades y supuestos se utilizan.
-3. Cómo cambian metal, costos y valor bajo las alternativas.
-4. Qué evidencia falta y cómo se verificará el resultado.
 
 </div>
 
